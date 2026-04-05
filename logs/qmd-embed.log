@@ -1,0 +1,131 @@
+Model: embeddinggemma
+
+[?25lQMD Warning: no GPU acceleration, running on CPU (slow). Run 'qmd status' for details.
+[?25l[?25l⠋ Gathering information
+[2K[1A[2K[G⠙ Gathering information
+[2K[1A[2K[G⠹ Gathering information
+[2K[1A[2K[G⠸ Gathering information
+[2K[1A[2K[G⠼ Gathering information
+[2K[1A[2K[G⠴ Gathering information
+[2K[1A[2K[G⠦ Gathering information
+[2K[1A[2K[G⠧ Gathering information
+[2K[1A[2K[G⠇ Gathering information
+[2K[1A[2K[G⠏ Gathering information
+[2K[1A[2K[G⠋ Gathering information
+[2K[1A[2K[G⠙ Gathering information
+[2K[1A[2K[G⠹ Gathering information
+[2K[1A[2K[G⠸ Gathering information
+[2K[1A[2K[G⠼ Gathering information
+[2K[1A[2K[G⠴ Gathering information
+[2K[1A[2K[G⠦ Gathering information
+[2K[1A[2K[G⠧ Gathering information
+[2K[1A[2K[G⠇ Gathering information
+[2K[1A[2K[G⠏ Gathering information
+[2K[1A[2K[G⠋ Gathering information
+[2K[1A[2K[G⠙ Gathering information
+[2K[1A[2K[G⠹ Gathering information
+[2K[1A[2K[G⠸ Gathering information
+[2K[1A[2K[G⠼ Gathering information
+[2K[1A[2K[G⠴ Gathering information
+[2K[1A[2K[G[?25h[?25hDownloading to ~/.cache/qmd/models
+[?25l[?25l⏵ hf_ggml-o...8_0.gguf  81.38% (267.40MB/328.58MB)  1.64kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.41% (267.50MB/328.58MB)  10.99kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.45% (267.63MB/328.58MB)  24.10kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.48% (267.75MB/328.58MB)  36.78kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.49% (267.79MB/328.58MB)  40.06kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.53% (267.91MB/328.58MB)  52.69kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.78% (268.71MB/328.58MB)  132.34kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.80% (268.78MB/328.58MB)  138.90kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.81% (268.84MB/328.58MB)  145.45kB/s
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  81.95% (269.30MB/328.58MB)  191.33kB/s |  5m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.19% (270.07MB/328.58MB)  268.78kB/s |  3m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.31% (270.48MB/328.58MB)  309.74kB/s |  3m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.44% (270.89MB/328.58MB)  349.89kB/s |  2m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.56% (271.30MB/328.58MB)  391.55kB/s |  2m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.63% (271.53MB/328.58MB)  413.86kB/s |  2m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.69% (271.71MB/328.58MB)  431.88kB/s |  2m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.78% (272.02MB/328.58MB)  463.01kB/s |  2m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.81% (272.12MB/328.58MB)  472.84kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  82.94% (272.54MB/328.58MB)  515.44kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.03% (272.84MB/328.58MB)  545.18kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.07% (272.95MB/328.58MB)  556.65kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.19% (273.37MB/328.58MB)  597.99kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.37% (273.97MB/328.58MB)  657.98kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.52% (274.44MB/328.58MB)  705.49kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.70% (275.03MB/328.58MB)  764.17kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  83.85% (275.54MB/328.58MB)  815.65kB/s |  1m left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  84.06% (276.22MB/328.58MB)  883.24kB/s | 59s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  84.37% (277.23MB/328.58MB)  984.03kB/s | 52s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  84.66% (278.19MB/328.58MB)  1.08MB/s  | 46s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  84.93% (279.07MB/328.58MB)  1.17MB/s  | 42s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  85.19% (279.92MB/328.58MB)  1.25MB/s  | 38s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  85.45% (280.80MB/328.58MB)  1.34MB/s  | 35s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  86.16% (283.12MB/328.58MB)  1.57MB/s  | 28s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  86.17% (283.15MB/328.58MB)  1.58MB/s  | 28s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  86.21% (283.29MB/328.58MB)  1.59MB/s  | 28s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  86.34% (283.70MB/328.58MB)  1.63MB/s  | 27s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  86.67% (284.79MB/328.58MB)  1.74MB/s  | 25s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  87.02% (285.94MB/328.58MB)  1.86MB/s  | 22s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  87.75% (288.36MB/328.58MB)  2.10MB/s  | 19s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  87.99% (289.13MB/328.58MB)  2.17MB/s  | 18s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  88.35% (290.31MB/328.58MB)  2.29MB/s  | 16s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  88.71% (291.49MB/328.58MB)  2.41MB/s  | 15s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  88.89% (292.09MB/328.58MB)  2.47MB/s  | 14s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  89.23% (293.19MB/328.58MB)  2.58MB/s  | 13s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  89.38% (293.70MB/328.58MB)  2.63MB/s  | 13s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  89.74% (294.88MB/328.58MB)  2.75MB/s  | 12s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  90.09% (296.04MB/328.58MB)  2.87MB/s  | 11s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  90.45% (297.22MB/328.58MB)  2.98MB/s  | 10s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  90.81% (298.40MB/328.58MB)  3.10MB/s  |  9s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  90.95% (298.84MB/328.58MB)  3.15MB/s  |  9s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  91.27% (299.92MB/328.58MB)  3.25MB/s  |  8s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  91.63% (301.10MB/328.58MB)  3.37MB/s  |  8s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  91.99% (302.27MB/328.58MB)  3.49MB/s  |  7s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  92.33% (303.39MB/328.58MB)  3.60MB/s  |  6s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  92.51% (303.98MB/328.58MB)  3.66MB/s  |  6s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  92.64% (304.40MB/328.58MB)  3.70MB/s  |  6s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  93.00% (305.58MB/328.58MB)  3.82MB/s  |  6s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  93.35% (306.73MB/328.58MB)  3.93MB/s  |  5s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  93.71% (307.93MB/328.58MB)  4.05MB/s  |  5s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  94.06% (309.09MB/328.58MB)  4.17MB/s  |  4s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  94.14% (309.33MB/328.58MB)  4.19MB/s  |  4s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  94.72% (311.23MB/328.58MB)  4.38MB/s  |  3s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  95.07% (312.41MB/328.58MB)  4.50MB/s  |  3s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  95.43% (313.59MB/328.58MB)  4.62MB/s  |  3s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  95.73% (314.57MB/328.58MB)  4.72MB/s  |  2s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  95.91% (315.15MB/328.58MB)  4.78MB/s  |  2s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  96.18% (316.03MB/328.58MB)  4.86MB/s  |  2s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  96.63% (317.51MB/328.58MB)  5.01MB/s  |  2s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  96.98% (318.69MB/328.58MB)  5.13MB/s  |  1s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  97.33% (319.82MB/328.58MB)  5.24MB/s  |  1s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  97.51% (320.42MB/328.58MB)  5.16MB/s  |  1s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  98.05% (322.17MB/328.58MB)  5.34MB/s  |  1s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  98.40% (323.34MB/328.58MB)  5.46MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  98.76% (324.52MB/328.58MB)  5.57MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  98.93% (325.09MB/328.58MB)  5.63MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  98.95% (325.14MB/328.58MB)  5.64MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  98.97% (325.22MB/328.58MB)  5.64MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  99.02% (325.38MB/328.58MB)  5.61MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  99.13% (325.72MB/328.58MB)  5.64MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  99.33% (326.39MB/328.58MB)  5.71MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  99.58% (327.23MB/328.58MB)  5.79MB/s  |  0s left
+[2K[1A[2K[G⏵ hf_ggml-o...8_0.gguf  99.92% (328.33MB/328.58MB)  5.90MB/s  |  0s left
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+[Error: ENOENT: no such file or directory, rename '/home/kk/.cache/qmd/models/hf_ggml-org_embeddinggemma-300M-Q8_0.gguf.ipull' -> '/home/kk/.cache/qmd/models/hf_ggml-org_embeddinggemma-300M-Q8_0.gguf'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'rename',
+  path: '/home/kk/.cache/qmd/models/hf_ggml-org_embeddinggemma-300M-Q8_0.gguf.ipull',
+  dest: '/home/kk/.cache/qmd/models/hf_ggml-org_embeddinggemma-300M-Q8_0.gguf'
+}
+
+Node.js v22.22.2
+Model: embeddinggemma
+
+[?25lQMD Warning: no GPU acceleration, running on CPU (slow). Run 'qmd status' for details.
+[?25h██████████████████████████████ 100%                                    
+
+✓ Done! Embedded 41 chunks from 18 documents in 19s

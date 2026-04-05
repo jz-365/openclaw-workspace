@@ -8,7 +8,7 @@ LOG="$WORKSPACE/logs/index.log"
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] Running incremental index update..." >> "$LOG"
 
 # 更新 QMD collection
-qmd update >> "$LOG" 2>&1
+export HF_ENDPOINT=https://hf-mirror.com && qmd update >> "$LOG" 2>&1
 
 # 更新 BM25 索引（仅增量）
 python3 "$WORKSPACE/scripts/bm25_indexer.py" --build >> "$LOG" 2>&1
