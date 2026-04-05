@@ -8,3 +8,13 @@
 [2026-04-05 02:00:01] OK: graph.db WAL mode
 [2026-04-05 02:00:01] OK: OpenClaw running
 [2026-04-05 02:00:01] Heartbeat OK
+[2026-04-05 03:00:01] OK: Disk 21%
+[2026-04-05 03:00:01] OK: Memory 4.59248%
+[2026-04-05 03:00:01] OK: graph.db WAL mode
+[2026-04-05 03:00:01] OK: OpenClaw running
+[2026-04-05 03:00:01] Heartbeat OK
+[2026-04-05 03:40:58] OK: Disk 21%
+[2026-04-05 03:40:58] OK: Memory 4.60485%
+[2026-04-05 03:40:58] OK: graph.db WAL mode
+[2026-04-05 03:40:58] OK: OpenClaw running
+[2026-04-05 03:40:58] Heartbeat OK

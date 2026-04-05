@@ -6,4 +6,4 @@
 # 备份：每日凌晨2点
 0 2 * * * bash /home/kk/.openclaw/workspace/scripts/backup.sh >> /home/kk/.openclaw/workspace/logs/backup.log 2>&1
 # Git推送：每日凌晨3点
-0 3 * * * cd /home/kk/.openclaw/workspace && git -c credential.helper="store --file ~/.git-credentials" pull origin main >> /home/kk/.openclaw/workspace/logs/git.log 2>&1 && git push origin main >> /home/kk/.openclaw/workspace/logs/git.log 2>&1
+0 3 * * * cd /home/kk/.openclaw/workspace && GIT_ASKPASS=echo git push origin main >> /home/kk/.openclaw/workspace/logs/git.log 2>&1
