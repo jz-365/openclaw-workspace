@@ -1,6 +1,8 @@
 # OpenClaw 定时任务
 # 自检：每小时第0分
 0 * * * * bash /home/kk/.openclaw/workspace/scripts/self-check.sh >> /home/kk/.openclaw/workspace/logs/heartbeat.log 2>&1
+# 增量索引：每小时第10分
+10 * * * * bash /home/kk/.openclaw/workspace/scripts/incremental_index.sh >> /home/kk/.openclaw/workspace/logs/index.log 2>&1
 # 备份：每日凌晨2点
 0 2 * * * bash /home/kk/.openclaw/workspace/scripts/backup.sh >> /home/kk/.openclaw/workspace/logs/backup.log 2>&1
 # Git推送：每日凌晨3点（需配置远程仓库）
