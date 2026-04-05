@@ -1,0 +1,7 @@
+# OpenClaw 定时任务
+# 自检：每小时第0分
+0 * * * * bash /home/kk/.openclaw/workspace/scripts/self-check.sh >> /home/kk/.openclaw/workspace/logs/heartbeat.log 2>&1
+# 备份：每日凌晨2点
+0 2 * * * bash /home/kk/.openclaw/workspace/scripts/backup.sh >> /home/kk/.openclaw/workspace/logs/backup.log 2>&1
+# Git推送：每日凌晨3点（需配置远程仓库）
+# 0 3 * * * cd /home/kk/.openclaw/workspace && git push origin master >> /home/kk/.openclaw/workspace/logs/git.log 2>&1
